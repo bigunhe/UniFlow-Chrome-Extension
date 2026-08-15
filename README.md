@@ -1,6 +1,6 @@
 # UniFlow Chrome Extension
 
-[![Repository](https://shields.io)](https://github.com/bigunhe/UniFlow-Chrome-Extension)
+Repository(https://github.com/bigunhe/UniFlow-Chrome-Extension)
 
 A Chrome extension designed specifically for the **SLIIT CourseWeb platform**. It automates the process of identifying, selecting, and bulk-downloading academic resources (lecture slides, assignments, and documents) from module pages. 
 
